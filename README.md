@@ -14,8 +14,8 @@ Ensure you have the environment set up using the provided `conda_env.yml`:
 conda env create -f conda_env.yml
 conda activate extraction
 ```
-Usage
-To run the extraction in the background (using nohup), use the following command structure. Replace the placeholders with your local paths:
+## Usage
+To run the extraction in the background, use the following command structure. Replace the placeholders with your local paths:
 
 ```Bash
 nohup python main.py \
